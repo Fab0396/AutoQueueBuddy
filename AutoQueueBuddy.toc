@@ -1,0 +1,13 @@
+## Interface: 120000
+## Title: AutoQueueBuddy
+## Notes: Minimap + Addon Compartment toggle (green=on, red=off). Auto-accepts LFG role/ready checks.
+## Author: You
+## Version: 1.1.1
+## SavedVariablesPerCharacter: AutoQueueBuddyDB
+
+## AddonCompartmentFunc: AutoQueueBuddy_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: AutoQueueBuddy_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: AutoQueueBuddy_OnAddonCompartmentLeave
+## IconTexture: Interface\RAIDFRAME\ReadyCheck-Waiting
+
+AutoQueueBuddy.lua
